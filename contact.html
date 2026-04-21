@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Kasor | Take care of your finances</title>
+        <link rel="icon" href="images/faviocn.png">
+        <!--    google fonts-->
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+        <!--    Font Awesome-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> 
+        <link href="bootstrap/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head> 
+    <body>
+ 
+
+        <!--   header start -->
+        <nav id="navbar" class="navbar nav navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.png" alt="" class="img-fluid light">
+                    <img src="images/logo-dark.png" alt="" class="img-fluid dark">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class=""> <i class="fa-solid fa-bars"></i> </span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-0 mb-sm-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link scroll" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link scroll" href="terms.html">Terms of Use </a>
+                        </li> 
+                        <li class="nav-item">
+                            <a class="nav-link scroll" href="privacy.html">Privacy Policy </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link scroll" href="contact.html">Contact Us </a>
+                        </li>  
+                    </ul> 
+                    <ul class="rq-code list-unstyled navbar-nav ">
+                        <li class="qr text-center"> 
+                            <div class=" pt-2">  
+                                <a href="#" >   <img src="images/app-3.png" alt="" class="img-fluid"> </a>
+                            </div>
+                        </li>
+                        <li class="dark-app">
+                            <a href="#" >   <img src="images/app-4.png" alt="" class="img-fluid"> </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav> 
+        <!--   header end -->
+        <!--     banner start -->
+        <div class="contact-area"> 
+            <div class="container-fluid px-2 px-sm-5 mx-0 mx-sm-5 ">
+                <div class="row">
+                    <div class="col-lg-4 my-auto text-white">
+                        <h1>Get in touch</h1>
+                        <p>Have any questions or inquiries?
+                            Feel free to reach out for any reason at all </p>
+                         
+                        <div class="mt-5 mb-5 mb-sm-0">
+                             <div class="icon"><span><i class="fa-regular fa-envelope"></i> </span> support@yourmail.com</div>
+                         </div>
+                    </div>
+                    <div class="col-lg-2  my-auto d-none d-sm-block">
+                        <img src="images/arrow-2.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col-lg-5 ">
+ 
+                         <div class="form-area">
+                             <form class="contact-form" id="reused_form" action="POST">
+                                 <div class="mb-3">
+                                     <label for="" class="form-label"> Name</label>
+                                     <input type="text" placeholder="Type your name" class="form-control" name="name" id="name" aria-describedby=""> 
+                                 </div>
+                                 <div class="mb-3">
+                                     <label for="exampleInputEmail1" class="form-label">Email</label>
+                                     <input placeholder="user123@mail.com" type="email" class="form-control" name="email" id="email" aria-describedby="emailHelp"> 
+                                 </div> 
+                                 <div class="mb-5">
+                                     <label for="exampleFormControlTextarea1" class="form-label">Your message</label>
+                                     <textarea placeholder="Message" class="form-control" name="comments" id="comments" rows="5"></textarea>
+                                 </div>
+                                 <button type="submit" class="btn btn-one">Send Message</button>
+                             </form>
+                             <div class="pt-5 mt-5" id="success_message" style="display:none; ">
+                                 <h3 class="text-success">Your message submitted successfully!</h3>
+                             </div>
+                             <div id="error_message" style="display:none; ">
+                                 <h3 class="text-danger">Error</h3> Sorry there was an error sending your form.
+                             </div>
+                         </div> 
+                    </div>  
+                </div>
+            </div>
+        </div>
+        <!--     banner end -->
+      
+      
+        <!--     Footer area start --> 
+        <div class="footer">
+            <div class="container-fluid">
+                <div class="row mb-5">
+                    <div class="col-lg-6"> 
+                        <div class="d-flex">
+                            <div class="flex-shrink-0 mt-2">
+                                <img src="images/fav-white.png" alt="...">
+                            </div>
+                            <div class="flex-grow-1 ms-5">
+                                <p class="h2">  Monitor your net worth and cash flow</p>
+                            </div>
+                        </div> 
+                    </div>
+                    <div class="col-lg-4 ms-auto mt-5 mt-sm-0">
+                        <p class="h4 mb-4">Follow us</p>
+                        <div class="social"> 
+                            <a href="#" ><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" ><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" ><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#" ><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <div class="row py-4 footer-bottom">
+                    <div class="col-lg-4 order-1 order-sm-0 mt-5 mt-sm-0">
+                        <p class="mb-0">© 2022 Kasor</p>
+                    </div>
+                    <div class="col-lg-8 text-start text-sm-end order-0 order-sm-1 ">
+                        <a href="terms.html"> Terms of Use</a>
+                        <a href="privacy.html">Privacy policy</a>
+                        <a href="index.html#price">Pricing</a>
+                        <a class="me-0" href="contact.html">Contact Us</a> 
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--     Footer area end -->
+
+        <script src="bootstrap/bootstrap.bundle.min.js"></script>   
+        <script src="js/jquery.min.js"></script>
+        <script src="js/script.js"></script>
+        <script src="js/form.js"></script>
+
+    </body> 
+</html>
